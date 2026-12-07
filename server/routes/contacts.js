@@ -1,0 +1,1 @@
+const router=require('express').Router(),c=require('../controllers/contacts'),auth=require('../middleware/auth'),admin=require('../middleware/admin');router.get('/',auth,admin,c.all);router.get('/:id',auth,admin,c.one);router.post('/',c.create);router.put('/:id',auth,admin,c.update);router.delete('/:id',auth,admin,c.remove);module.exports=router;

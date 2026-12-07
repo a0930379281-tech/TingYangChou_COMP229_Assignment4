@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+.env
+client/.env
+client/dist/
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+
+cypress/videos/
+cypress/screenshots/
