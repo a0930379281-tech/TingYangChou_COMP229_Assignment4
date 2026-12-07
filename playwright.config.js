@@ -1,2 +1,32 @@
-const {defineConfig}=require('@playwright/test');
-module.exports=defineConfig({testDir:'./e2e',use:{baseURL:process.env.TEST_BASE_URL||'http://127.0.0.1:5173',trace:'on',video:'on',screenshot:'on'},reporter:[['html',{open:'never'}],['list']],webServer:process.env.TEST_BASE_URL?undefined:{command:'npm run dev',url:'http://127.0.0.1:5173',reuseExistingServer:true,timeout:120000}});
+
+const { defineConfig } = require('@playwright/test');
+
+const baseURL =
+  process.env.TEST_BASE_URL || 'http://localhost:5173';
+
+module.exports = defineConfig({
+  testDir: './e2e',
+
+  timeout: 30000,
+
+  use: {
+    baseURL,
+    trace: 'on',
+    video: 'on',
+    screenshot: 'on',
+  },
+
+  reporter: [
+    ['html', { open: 'never' }],
+    ['list'],
+  ],
+
+  webServer: process.env.TEST_BASE_URL
+    ? undefined
+    : {
+        command: 'npm run dev',
+        url: baseURL,
+        reuseExistingServer: true,
+        timeout: 120000,
+      },
+});
