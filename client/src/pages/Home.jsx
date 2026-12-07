@@ -29,6 +29,12 @@ function Home() {
                     practical solutions for real-world challenges.
                 </p>
 
+                <p>
+                    Welcome to my updated portfolio! Explore my software
+                    engineering projects, technical skills, and professional
+                    experience.
+                </p>
+
                 <div className="hero-buttons">
                     <a href="/projects" className="primary-button">
                         View My Projects
