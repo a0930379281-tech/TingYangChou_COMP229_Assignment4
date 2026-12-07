@@ -37,7 +37,7 @@ function Home() {
 
                 <div className="hero-buttons">
                     <a href="/projects" className="primary-button">
-                        View My Projects
+                       View My Projects
                     </a>
 
                     <a href="/about" className="secondary-button">
